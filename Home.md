@@ -1,1 +1,3 @@
-Welcome to the g27-aula1-tiendaonline-g27 wiki!
+# Bienvenidos / _Welcome_ 🌱
+
+![Green Buddies](https://i.ibb.co/9ykvZTJ/green-Buddies-Logo.png)
